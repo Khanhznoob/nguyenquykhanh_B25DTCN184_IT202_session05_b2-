@@ -1,0 +1,3 @@
+Thiếu tính nhất quán: Trong SQL, dữ liệu là một tập hợp không thứ tự. Nếu không có ORDER BY, Database sẽ bốc đại 5 dòng nó thấy tiện nhất
+LIMIT chạy sau cùng: Lệnh LIMIT 5 hiện tại chỉ cắt lấy 5 dòng đầu tiên mà nó gặp, chứ không phải 5 dòng có thời gian mới nhất
+Kết quả: Danh sách bị nhảy ngẫu nhiên mỗi lần truy vấn vì thứ tự quét dữ liệu của hệ thống không cố định
